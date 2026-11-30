@@ -1,10 +1,10 @@
 <br>
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=RAZZERBLADE.visitor-badge&left_color=black&right_color=hotpink&left_text=<3">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=RAZZERBLADE.visitor-badge&left_color=white&right_color=purple&left_text=<3">
 <br><br>
-<img src="https://github.com/user-attachments/assets/842a2910-4c63-46db-ba61-5310c5a61492" width="80%" height="auto" alt="hello">
+<img src="https://cdn.imgchest.com/files/f37eb92133b4.png" width="80%" height="auto" alt="hello">
 <br><br>
-<p><a href="https://razzerblade.atabook.org/">新book</a>⠀⠀⠀‧⠀⠀₊ ♪ ˚⠀⠀⊹⠀⠀⠀<a href="https://blueberrydelights.straw.page/">strawpage</a></p>
+<p><a href="https://razzerblade.atabook.org/">新book</a>⠀⠀⠀‧⠀⠀₊ ♪ ˚⠀⠀⊹⠀⠀⠀<a href="https://televisionvillainy.straw.page/">strawpage</a></p>
 <br><br>
   <img src="https://cdn.imgchest.com/files/f3115c8d74de.png" width="15%" height="auto" alt="stamp">
   <img src="https://cdn.imgchest.com/files/7e571ef63a96.webp" width="15%" height="auto" alt="stamp">
