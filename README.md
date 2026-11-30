@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=RAZZERBLADE.visitor-badge&left_color=white&right_color=purple&left_text=<3">
 <br><br>
-<img src="https://cdn.imgchest.com/files/f37eb92133b4.png" width="80%" height="auto" alt="hello">
+<img src="[https://cdn.imgchest.com/files/f37eb92133b4.png]" width="80%" height="auto" alt="hello">
 <br><br>
 <p><a href="https://razzerblade.atabook.org/">新book</a>⠀⠀⠀‧⠀⠀₊ ♪ ˚⠀⠀⊹⠀⠀⠀<a href="https://televisionvillainy.straw.page/">strawpage</a></p>
 <br><br>
