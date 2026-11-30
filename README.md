@@ -9,5 +9,5 @@
   <img src="https://cdn.imgchest.com/files/7c441ec64a6f.webp" width="15%" height="auto" alt="stamp">
   <img src="https://cdn.imgchest.com/files/89ac2bb2f3e1.gif" width="15%" height="auto" alt="stamp">
   <img src="https://cdn.imgchest.com/files/8a07617f413d.webp" width="15%" height="auto" alt="stamp">
-  <img src="https://cdn.imgchest.com/files/d063e30364cd.webp" width="15%" height="auto" alt="stamp">
+  <img src="https://cdn.imgchest.com/files/8ea5e63e2812.webp" width="15%" height="auto" alt="stamp">
 </div>
