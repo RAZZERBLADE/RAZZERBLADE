@@ -6,8 +6,8 @@
 <br><br>
 <p><a href="https://razzerblade.atabook.org/">新book</a>⠀⠀⠀‧⠀⠀₊ ♪ ˚⠀⠀⊹⠀⠀⠀<a href="https://blueberrydelights.straw.page/">strawpage</a></p>
 <br><br>
-  <img src="https://cdn.imgchest.com/files/7c441ec64a6f.webp" width="15%" height="auto" alt="stamp">
-  <img src="https://cdn.imgchest.com/files/89ac2bb2f3e1.gif" width="15%" height="auto" alt="stamp">
-  <img src="https://cdn.imgchest.com/files/8a07617f413d.webp" width="15%" height="auto" alt="stamp">
+  <img src="https://cdn.imgchest.com/files/f3115c8d74de.png" width="15%" height="auto" alt="stamp">
+  <img src="https://cdn.imgchest.com/files/7e571ef63a96.webp" width="15%" height="auto" alt="stamp">
+  <img src="https://cdn.imgchest.com/files/420eb560f134.webp" width="15%" height="auto" alt="stamp">
   <img src="https://cdn.imgchest.com/files/8ea5e63e2812.webp" width="15%" height="auto" alt="stamp">
 </div>
