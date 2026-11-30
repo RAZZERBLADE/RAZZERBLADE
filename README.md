@@ -1,6 +1,6 @@
 <br>
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=RAZZERBLADE.visitor-badge&left_color=white&right_color=purple&left_text=<3">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=RAZZERBLADE.visitor-badge&left_color=white&right_color=lavender&left_text=<3">
 <br><br>
   <img src=https://github.com/RAZZERBLADE/RAZZERBLADE/blob/main/Untitled222_20261129211929.png?raw=true
 <br><br>
